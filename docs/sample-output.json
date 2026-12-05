@@ -1,0 +1,30 @@
+{
+  "metrics": {
+    "Open balance": 3300,
+    "Lowest score": 47.6,
+    "Dealers over 60 days": 1
+  },
+  "rows": [
+    {
+      "dealer": "West",
+      "outstanding": 1700,
+      "dso_days": 6.38,
+      "oldest_bucket": "61+",
+      "score": 47.6
+    },
+    {
+      "dealer": "North",
+      "outstanding": 1500,
+      "dso_days": 4.5,
+      "oldest_bucket": "31-60",
+      "score": 64.0
+    },
+    {
+      "dealer": "East",
+      "outstanding": 100,
+      "dso_days": 0.5,
+      "oldest_bucket": "0-30",
+      "score": 94.3
+    }
+  ]
+}

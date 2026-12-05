@@ -1,0 +1,14 @@
+{
+  "description": "Compares dealer collections with amounts due and highlights balances that still need follow-up.",
+  "topics": [
+    "dealer-management",
+    "receivables",
+    "collections",
+    "sales-operations",
+    "python",
+    "sql",
+    "portfolio-project"
+  ],
+  "social_preview": "assets/social-preview.png",
+  "source_revision": "118a7ffc9ab7b86673236012b3cfcc5c38417461"
+}
